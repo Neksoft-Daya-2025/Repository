@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Overview",
+    "audio": "/help/repository/01-overview.mp3",
+    "transcript": "Welcome to the Company Repository. This area is used to upload, organize, search, and manage company documents in a secure and structured way. Files can be stored in the main repository or inside the correct folder."
+  },
+  {
+    "title": "Choose the correct location",
+    "audio": "/help/repository/02-choose-location.mp3",
+    "transcript": "Before uploading a file, first check your current location. If the file belongs inside a specific folder, open that folder first. The file will be uploaded into the location currently shown on the screen."
+  },
+  {
+    "title": "Upload a file",
+    "audio": "/help/repository/03-upload-file.mp3",
+    "transcript": "To add a file, click the New button or the Upload File option. In the upload window, choose the document from your computer, then review the required details before submitting."
+  },
+  {
+    "title": "Classification",
+    "audio": "/help/repository/04-classification.mp3",
+    "transcript": "Select the correct classification for the document. Use Internal for normal company work. Use a higher classification for confidential, statutory, client, finance, or compliance related files."
+  },
+  {
+    "title": "Owner allocation",
+    "audio": "/help/repository/05-owner-allocation.mp3",
+    "transcript": "Owner allocation identifies the person responsible for the file. If an owner is selected, that user becomes accountable for the document. If left blank, the signed in user may remain the owner."
+  },
+  {
+    "title": "Expiry date",
+    "audio": "/help/repository/06-expiry-date.mp3",
+    "transcript": "Use the expiry date for documents that have a validity period, such as agreements, certificates, licenses, policies, and compliance records. Leave it blank when the document does not expire."
+  },
+  {
+    "title": "Drag and drop upload",
+    "audio": "/help/repository/07-drag-drop.mp3",
+    "transcript": "You can also upload a file by dragging it from your computer and dropping it into the upload area. This is useful for quick uploads while working inside the correct folder."
+  },
+  {
+    "title": "After upload actions",
+    "audio": "/help/repository/08-after-upload.mp3",
+    "transcript": "After upload, the file appears in the repository list. Based on your permission, you can view, preview, download, rename, share, or delete the file."
+  },
+  {
+    "title": "Common issues",
+    "audio": "/help/repository/09-common-issues.mp3",
+    "transcript": "If upload does not work, check your permission, file size, file type, and current folder. Also check whether the folder is locked. Only authorized users can upload into restricted folders."
+  }
+]
